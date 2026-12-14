@@ -173,3 +173,7 @@ Allure 将 XFAIL 显示为灰色 `skipped`。历史截图中的 9 条是当时�
 - 仅手动触发：Locust 轻量基线，或独立的 smoke/explore/confirm 阶梯实验；不同运行环境的数值不混用。
 
 业务回归会从固定 mall commit 构建真实服务；框架自测则隔离外部依赖，检查测试工具本身。
+
+## License
+
+本项目采用 [MIT License](LICENSE)。
